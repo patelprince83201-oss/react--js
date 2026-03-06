@@ -1,0 +1,47 @@
+*{
+    color:WHITE;
+}
+
+body{
+    background-color:rgb(210, 143, 154);
+}
+div{
+    margin:500pxpx;
+height: 50px;
+    background-color: black;
+}
+a{
+    text-decoration: none;
+    margin-right: 200px;
+
+}
+#class{
+    color:goldenrod;
+    font-size:25px;
+}
+
+button{
+    color:goldenrod;
+}
+footer{
+    color:black;
+    text-align:center;
+
+}
+main{
+    margin-top:470px;
+}
+
+
+img{
+    position:absolute;
+    top:70px;
+    margin:500px;
+    margin-top: 200px;
+
+}
+P{
+    position:absolute;
+    top:170px;
+   color:black;
+}

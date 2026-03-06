@@ -1,0 +1,372 @@
+*{
+     margin :0px;
+     padding:0px;
+
+}
+button{
+    padding:0px;
+    margin: 0px;
+}
+
+.navbar{
+   height:60px;
+    background-color:rgb(0, 0, 0);
+    
+    color:white;
+    display: flex;
+    align-items: center;
+  
+
+  
+}
+
+
+.nav-logo{
+     display: flex;
+     text-align: center;
+     
+     
+}
+.logo{
+    position: absolute;
+    top:0.5rem;
+    left:0.8rem;
+   font-size:2rem;
+   color : white;
+   box-shadow:3px 3px 3px rgb(193, 186, 186);
+}   
+
+.border:hover{
+    color:white;
+    text-decoration: underline;
+}
+
+
+.about{
+    position: absolute;
+    left:10rem;
+    text-decoration: none;
+    color:#cccccc;
+   
+    
+}
+
+.collection{
+     position: absolute;
+    left:20rem;
+     text-decoration: none;
+       color:#cccccc;
+}
+.HELP{
+    position:absolute;
+    right:13rem;
+     text-decoration: none;
+     color:#cccccc
+    
+}
+
+.Login{
+position:absolute;
+    right:6rem;
+     text-decoration: none;
+     color:#cccccc
+}
+
+.nav-serch{
+   
+   position: absolute;
+    left:31rem;
+    top:1.9rem;
+  
+}
+
+.nav-serch:hover{
+     border:1.6px solid orange;
+     border-radius: 0.2rem;
+}
+
+.fa-solid{
+    background-color: orange;
+    position: absolute;
+    left:41.4rem;
+    top:1.9rem;
+    font-size:19px;
+    border-radius: 0.2rem;
+}
+.fa-solid:hover{
+    color:white;
+}
+
+.name{
+      font-size:0.8rem;
+}
+.category{
+    position:absolute;
+    right:23.9rem;
+    top:0.9rem
+}
+
+/* main parth of css */
+
+
+.images{
+    height: 450px;
+  
+    display: flex;
+    margin-top:4rem;
+
+}
+
+.main{
+    flex-direction: row;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.hero-section1{
+    height:400px;
+    width:200px;
+   
+    position: absolute;
+    left:3rem;
+    background-image:url("photo_img.jpg");
+    background-size: cover;
+}
+
+.heding{
+ position:absolute;
+ top: 400px;
+ font-size:13px;
+ left:0.3rem;
+}
+
+
+
+.main-span{
+    position:absolute;
+ top: 419px;
+ font-size:13px;
+ left:0.3rem;
+}
+
+.hero-section2{
+        
+    height:400px;
+    width:200px;
+    left:32rem;
+   position: absolute;
+  background-image: url("image_dimond.jpg");
+  background-size:cover ;
+}
+.min-heding2{
+    position:absolute;
+    top:25rem;
+    font-size:13px;
+
+}
+.main-span2{
+    position:absolute;
+    top:27rem;
+    font-size:13px;
+
+}
+
+
+
+
+.hero-section3{ 
+    height:400px;
+    width:240px;
+    right:2rem;
+   position: absolute;
+  background-image: url("image_photo.jpg");
+  background-size: cover;
+  
+}
+.main-heding3{
+    position: absolute;
+    top:25rem;
+    font-size:13px;
+}
+.main-span3{
+    position:absolute;
+    top:27rem;
+    font-size:13px;
+
+}
+.save3{
+    position:absolute;
+ top: 403px;
+ font-size:13px;
+ left:11rem;
+ background-color: white;
+
+}
+
+
+.imges2{
+    height: 632px;
+    
+    display: flex;
+    align-items: center;
+    margin-top:4rem;
+}
+  
+
+.big-poster1{
+   background-image: url("poster\ imge.jpg");
+   background-size:cover;
+   
+    height:550px;
+    width:450px;
+   
+    
+}
+
+
+.besthedig{
+    position: absolute;
+    
+    right:1rem;
+    top:47.9rem;
+}
+
+
+
+.benifits{
+    position: absolute;
+    right:5rem;
+    top:58rem;
+}
+.banifits2{
+     position: absolute;
+    right:13rem;
+    top:3rem;
+}
+
+.pichure{
+    height:600px;
+    width:1000px;
+   
+}
+
+.img2 {
+    background-image: url("poster.-img2.jpg");
+    height:600px;
+    width:600px;
+    position: absolute;
+    left:-40rem;
+}
+.img{
+    background-image: url("imge-display1.jpg");
+    background-size: cover;
+    height: 600px;
+    width:600px;
+    position: absolute;
+    left:38rem;
+}
+
+
+.lastparth{
+    height: 500px;
+    border:2px solid black;
+
+}
+
+.footer-one{
+    display: flex;
+    
+
+
+}
+
+.items{
+    padding-top:6rem;
+    padding-left:8rem;
+    font-size:2rem;
+
+}
+
+
+.fotter{
+    display: flex;
+    height:500px;
+   
+    background-color: #eceaea;
+    
+}
+
+
+ #shop{
+    display: flex;
+    padding-left:7rem;
+    padding-top:8rem ;
+    font-size:1.1rem;
+       color:blue;
+    
+ }
+
+ .one{
+    display: block;
+    padding-top:1rem;
+    padding-left:8rem;
+ }
+
+ .contect{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    padding-left:22rem;
+    padding-top:26rem;
+   
+ }
+ .Corporateinfo{
+display: block;
+justify-content: center;
+align-items:center;
+
+
+   
+ }
+
+ .Corporateinfo2{
+    position: absolute;
+    top:124.8rem;
+    font-size:1.2rem;
+    left:32rem;
+    color:blue;
+ }
+
+ .information{
+     position: absolute;
+    top:127.4rem;
+    left:33rem
+ }
+
+
+ .help1{
+    display: block;
+    padding-top:7.8rem;
+    padding:8rem;
+    padding-left:12rem;
+ }
+
+ 
+ .extra1{
+    display: block;
+    padding-top:23.8rem ;
+    padding-right: 3rem;
+ }
+
+ 
+ @media screen and(width:800px){
+    .fotter{
+         background-color: blue;
+         color:white;
+
+        }
+ }
+ .help2{
+        color:blue;
+ }

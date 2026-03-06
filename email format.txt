@@ -1,0 +1,16 @@
+Dear Hiring Manager,
+
+I hope this email finds you well.
+
+I am writing to express my interest in an internship opportunity at your organization. I am currently pursuing a 4-year integrated degree program, with 2 years completed and 2 years ongoing. I have foundational knowledge of JavaScript and a strong interest in frontend, backend, and Python development.
+
+I am eager to apply my academic knowledge to real-world projects, enhance my technical skills, and learn new technologies. I am highly motivated, adaptable, and ready to take on new challenges while contributing positively to your team.
+
+Please find my resume attached for your review. I would welcome the opportunity to further discuss how I can contribute to your organization.
+
+Thank you for your time and consideration.
+
+Sincerely,
+Patel Prince
+Email: [yourname@email.com](mailto:yourname@email.com)
+Phone: +91-XXXXXXXXXX

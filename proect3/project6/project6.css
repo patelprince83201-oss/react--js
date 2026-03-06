@@ -1,0 +1,21 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}   
+
+.inputdata{
+    display: flex;
+    justify-content: center;
+    margin-top:10rem;
+  
+}
+
+#input{
+    font-size: 2rem;
+}
+.btn{
+display:flex;
+justify-content: center;
+margin-top: 2rem;
+}

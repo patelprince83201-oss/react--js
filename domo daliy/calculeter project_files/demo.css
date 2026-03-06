@@ -1,0 +1,106 @@
+*{
+    padding: 0px;
+    margin: 0px;
+
+}
+.clelulater{
+    height: 27rem;
+    width: 25rem;
+ 
+    background-color: rgb(158, 210, 210);
+}
+body{
+    background-color: rgb(213, 222, 222);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.input{
+     display: flex;
+     margin:1rem;
+    justify-content:right;
+  text-decoration: none;
+    padding:1rem;
+    border-radius: 0.6rem   ;
+    width: 21rem;
+    font-size:1rem;
+    
+    
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+
+.elements{
+    height: 3rem;
+    width: 3rem;
+    border: none;
+    border:1px solid  black;
+    border-radius: 0.6rem;  
+  margin-top: 1rem;
+}
+
+.buttons2{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    padding-top:1.7rem;
+}
+.elements2{
+    height: 3rem;
+    width: 3rem;
+    border: none;
+    border:1px solid  black;
+    border-radius: 0.6rem;
+      margin-top: 1rem;
+}
+
+.buttons3{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    padding-top:1.7rem;
+}
+.elements3{
+    height: 3rem;
+    width: 3rem;
+    border: none;
+    border:1px solid  black;
+    border-radius: 0.6rem;
+      margin-top: 1rem;
+}
+
+.buttons4{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    padding-top:1.7rem;
+}
+.elements4{
+    height: 3rem;
+    width: 3rem;
+    border: none;
+    border:1px solid  black;
+    border-radius: 0.6rem;
+      margin-top: 1rem;
+}
+
+.buttons5{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    padding-top:1.7rem;
+}
+.elements5  {
+    height: 3rem;
+    width: 3rem;
+    border: none;
+    border:1px solid  black;
+    border-radius: 0.6rem;
+      margin-top: 1rem;
+}
+

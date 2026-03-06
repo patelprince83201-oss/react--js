@@ -1,0 +1,164 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    border:border-box;
+}
+
+
+#navbar{
+    height: 70px;
+    background-color:rgb(202, 54, 54);
+    display: flex;
+    color:white;
+}
+
+#navlogo{
+    height: 60px;
+    width: 170px;
+  
+}
+.logo{
+
+    display: flex;
+    margin-left:2rem ;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+}
+
+
+.logo:hover{
+    color:rgb(255, 106, 0);
+
+}
+.para:hover{
+    color:rgb(255, 106, 0);
+
+}
+.para{
+    display: flex;
+    margin-top: 0px;
+    width: 200px;
+    justify-content: center;
+    align-items: center;
+}
+
+.sections{
+    
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    margin-left: 30rem;
+}
+
+.hadersection{
+    text-decoration: none;
+    color:white ;
+    font-size: 1.2rem;
+    
+}
+
+.hadersection:hover{
+    color:rgb(255, 106, 0);
+  
+}
+
+.mainsection{
+    height: 35rem;
+}
+
+.mainlogo{
+    background-image: url("herosectionimage3_files/img4.jpg");
+    background-size: cover;
+    height:35rem ;
+    
+
+}
+
+.heding1{
+
+    height:20rem ;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    
+    color:white;
+}
+
+.btn1{
+    width:2.6;
+    height:2.6rem;
+    display: flex;
+    justify-content: center;
+    padding: 4rem;
+    
+    
+}
+
+.mainbtn1{
+    border-radius:0.5rem;
+    border: none;
+    border:1.3px,solid, rgb(255, 106, 0);
+
+    
+}
+
+.mainbtn1:hover{
+    font-size:1rem;
+    font-family:Arial, Helvetica, sans-serif;
+    background:rgb(255, 106, 0);
+    color:white;
+    border:1.5px,solid,black;
+}
+
+
+
+
+.contectsection{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    margin-top: 2rem;
+  
+
+
+}
+
+.box{
+    
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    border-radius:0.4rem;
+    background-color: rgb(248, 253, 253);
+    height: 20rem;
+    width:15rem;
+}
+
+.Equipment{
+    margin-top: 2rem;
+    font-style:initial;
+    color:rgb(250, 117, 0);
+}
+
+.detils{
+    margin-top: 3rem;
+    font-size:1.2rem;
+
+}
+
+
+.tariner{
+    color: rgb(255, 106, 0);
+    margin-top:2rem ;
+}
+
+.tranersdetils{
+    margin-top: 3rem;
+    font-size:1.2rem;
+
+}
+
+.HealthReport{
+    color: rgb(255, 106, 0);
+    margin-top:2rem ;
+}
