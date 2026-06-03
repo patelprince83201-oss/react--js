@@ -8,8 +8,8 @@
 //     {name:"raja",age:22},
 // ]
 
-// let find =person.find(person=>person.age>25)
-// console.log(find)
+// let getdata =person.find(person=>person.age>20)
+// console.log(getdata)
 
 
 // let arr =[ 32,3,2,323,2,3,23,2];
@@ -47,11 +47,11 @@
 //     console.log(res2);
 
 
-//     🔹 11. includes() – Check Value Exists
+//     🔹 11. includes() – Check Value Exists or not 
 
-//     let age =[ 33,22,34,2];
-//     let check = age.includes(33);
-//     console.log(check)
+    // let age =[ 33,22,34,2];
+    // let check = age.includes(33);
+    // console.log(check)
 
 // 🔹 13. splice() – Remove/Insert
  
@@ -71,6 +71,7 @@
 
 
 // let arr =[50,10,30,40,100,400,300,500];
+
 // let data = arr.sort((a,b)=>{
 //     return a-b;
 // });
@@ -95,10 +96,11 @@
 
 // used to convert the nested arr in to the singal array
 
-// let arr =[1,3,[3,23,2,3],[2,3,43]];
+// let arr =[1,3,[3,23,2,3],[2,3,43]];   
 
-// let combine = arr.flat();
+//  let combine = arr.flat();
 // console.log(combine)
+
 
 
 // let data =[1,[2,[3,[4,[5,[6]]]]]];
@@ -118,6 +120,7 @@
 // let sum =[1,2,3,4];
 // let add = sum.join("+");
 // console.log(add)
+
 // let datasum = sum.reduce((currm,prev)=>{
 //     return currm + prev;
 // })   
@@ -531,7 +534,9 @@
 // console.log(promise)
 
 
-//                                             whit out using  new peomise  sentnces
+//                            whit out using  new peomise  sentnces  
+
+
 // async function name(params) {
 //     return  prince ;
     
@@ -657,8 +662,7 @@
 // x = 22;
 
 
-
-                                                  //    what is coluser
+                                 //    what is coluser
 
 
 // function myname(name) {
@@ -864,7 +868,7 @@
 // console.log(data)
 
 
-                        //  What is async/awai t?
+                        //  What is async/await?
 
 
 // let data = new Promise(( res,rej)=>{
@@ -1263,16 +1267,27 @@
 // }, 7000)
 
 
-let data = new Promise((res,rej)=>{
-    console.log ("data is:",323);
-    res(200);
+// let data = new Promise((res,rej)=>{
+//     console.log ("data is:",323);
+//     res(200);
 
-})
+// })
 
- async function res() {
-    let res = await(data);
-    console.log("status is :",res);
+//  async function res() {
+//     let res = await(data);
+//     console.log("status is :",res);
 
     
-}
-res()
+// }
+// res()
+
+
+// let count = 0;
+// while(count <= 10){
+   
+//     if(count%2=== 0){
+//         console.log(`event number is ${count}`)
+//     }
+//     count++
+// }
+

@@ -1,0 +1,23 @@
+/* .stop{
+    height: 400px;
+    width: 70rem;
+    background-color: rgb(196, 196, 212);
+}
+
+.data{
+    height:300px ;
+    width: 300px;
+    background-color: blue;
+    color:white;
+
+} */
+
+
+.imgstyle{
+    height: 200px;
+    width: 200px;
+    border-radius: 2rem;
+    border:2px solid black;
+    background-size: cover;
+
+}
